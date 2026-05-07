@@ -2,6 +2,11 @@
 
 > Transform raw council audio recordings into structured, actionable meeting minutes using **Voxtral** speech-to-text and **Mistral** language models.
 
+[![Live Demo](https://img.shields.io/badge/🤗%20HuggingFace-Live%20Demo-yellow)](https://huggingface.co/spaces/Karthikb87/MeetingMind-Minutes_Generator)
+[![Python](https://img.shields.io/badge/Python-3.11+-blue)](https://www.python.org/)
+[![Gradio](https://img.shields.io/badge/Gradio-6.14-orange)](https://gradio.app/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
 ---
 
 ## 📸 Overview
